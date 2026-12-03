@@ -2,7 +2,7 @@ const express=require("express")
 const app=express();
 
 app.get("/",async(req,res)=>{
-    return res.json("hello from cloud")
+    return res.json("hello from cloud version 2")
 })
 
 app.listen(3000,()=>{
